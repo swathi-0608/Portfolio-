@@ -1002,3 +1002,18 @@ footer p {
         transform: none;
     }
 }
+.resume-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.resume-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px rgba(139, 92, 246, 0.4);
+}
